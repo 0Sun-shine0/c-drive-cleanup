@@ -1,0 +1,26 @@
+# 忽略数据目录
+/data
+
+# 忽略临时文件
+*.tmp
+*.temp
+
+# 忽略日志文件
+*.log
+
+# 忽略 IDE 相关文件
+.vscode/
+.idea/
+*.suo
+*.user
+
+# 忽略编译生成的文件
+*.pyc
+__pycache__/
+
+# 忽略系统文件
+Thumbs.db
+.DS_Store
+
+# 忽略 PowerShell 脚本执行日志
+*.ps1.log
